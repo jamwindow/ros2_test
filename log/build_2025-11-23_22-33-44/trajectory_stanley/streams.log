@@ -1,0 +1,25 @@
+[0.029s] Invoking command in '/home/tinh/ros2_ws/build/trajectory_stanley': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/trajectory_stanley -- -j16 -l16
+[0.251s] [ 50%] [32mBuilding CXX object CMakeFiles/stanley_node.dir/src/stanley_node.cpp.o[0m
+[14.019s] [100%] [32m[1mLinking CXX executable stanley_node[0m
+[14.529s] [100%] Built target stanley_node
+[14.551s] Invoked command in '/home/tinh/ros2_ws/build/trajectory_stanley' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/trajectory_stanley -- -j16 -l16
+[14.567s] Invoking command in '/home/tinh/ros2_ws/build/trajectory_stanley': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tinh/ros2_ws/build/trajectory_stanley
+[14.578s] -- Install configuration: ""
+[14.578s] -- Installing: /home/tinh/ros2_ws/install/trajectory_stanley/lib/trajectory_stanley/stanley_node
+[14.587s] -- Set non-toolchain portion of runtime path of "/home/tinh/ros2_ws/install/trajectory_stanley/lib/trajectory_stanley/stanley_node" to ""
+[14.587s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/package_run_dependencies/trajectory_stanley
+[14.587s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/parent_prefix_path/trajectory_stanley
+[14.587s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/ament_prefix_path.sh
+[14.587s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/ament_prefix_path.dsv
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/path.sh
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/path.dsv
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.bash
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.sh
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.zsh
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.dsv
+[14.588s] -- Installing: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/package.dsv
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/packages/trajectory_stanley
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/cmake/trajectory_stanleyConfig.cmake
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/cmake/trajectory_stanleyConfig-version.cmake
+[14.588s] -- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/package.xml
+[14.590s] Invoked command in '/home/tinh/ros2_ws/build/trajectory_stanley' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tinh/ros2_ws/build/trajectory_stanley

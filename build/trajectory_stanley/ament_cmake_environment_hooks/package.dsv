@@ -1,0 +1,4 @@
+source;share/trajectory_stanley/local_setup.bash
+source;share/trajectory_stanley/local_setup.dsv
+source;share/trajectory_stanley/local_setup.sh
+source;share/trajectory_stanley/local_setup.zsh

@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/stanley_node.dir/src/stanley_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable stanley_node[0m
+[100%] Built target stanley_node
+-- Install configuration: ""
+-- Installing: /home/tinh/ros2_ws/install/trajectory_stanley/lib/trajectory_stanley/stanley_node
+-- Set non-toolchain portion of runtime path of "/home/tinh/ros2_ws/install/trajectory_stanley/lib/trajectory_stanley/stanley_node" to ""
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/package_run_dependencies/trajectory_stanley
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/parent_prefix_path/trajectory_stanley
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/ament_prefix_path.sh
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/path.sh
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/path.dsv
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.bash
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.sh
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.zsh
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.dsv
+-- Installing: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/package.dsv
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/packages/trajectory_stanley
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/cmake/trajectory_stanleyConfig.cmake
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/cmake/trajectory_stanleyConfig-version.cmake
+-- Up-to-date: /home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/package.xml

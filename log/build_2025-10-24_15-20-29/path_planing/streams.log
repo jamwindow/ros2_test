@@ -1,0 +1,56 @@
+[0.011s] Invoking command in '/home/tinh/ros2_ws/build/path_planing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tinh/ros2_ws/src/path_planing -DCMAKE_INSTALL_PREFIX=/home/tinh/ros2_ws/install/path_planing
+[0.083s] -- The C compiler identification is GNU 13.3.0
+[0.151s] -- The CXX compiler identification is GNU 13.3.0
+[0.175s] -- Detecting C compiler ABI info
+[0.288s] -- Detecting C compiler ABI info - done
+[0.298s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.299s] -- Detecting C compile features
+[0.299s] -- Detecting C compile features - done
+[0.313s] -- Detecting CXX compiler ABI info
+[0.428s] -- Detecting CXX compiler ABI info - done
+[0.436s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.436s] -- Detecting CXX compile features
+[0.437s] -- Detecting CXX compile features - done
+[0.439s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.557s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.640s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.672s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.683s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.696s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.712s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.777s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.780s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.859s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.876s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.896s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.964s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.991s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[1.088s] -- Configuring done (1.1s)
+[1.098s] -- Generating done (0.0s)
+[1.101s] -- Build files have been written to: /home/tinh/ros2_ws/build/path_planing
+[1.113s] Invoked command in '/home/tinh/ros2_ws/build/path_planing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tinh/ros2_ws/src/path_planing -DCMAKE_INSTALL_PREFIX=/home/tinh/ros2_ws/install/path_planing
+[1.114s] Invoking command in '/home/tinh/ros2_ws/build/path_planing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/path_planing -- -j16 -l16
+[1.165s] [ 50%] [32mBuilding CXX object CMakeFiles/path.dir/src/path.cpp.o[0m
+[4.569s] [100%] [32m[1mLinking CXX executable path[0m
+[4.714s] [100%] Built target path
+[4.729s] Invoked command in '/home/tinh/ros2_ws/build/path_planing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/path_planing -- -j16 -l16
+[4.739s] Invoking command in '/home/tinh/ros2_ws/build/path_planing': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tinh/ros2_ws/build/path_planing
+[4.745s] -- Install configuration: ""
+[4.745s] -- Installing: /home/tinh/ros2_ws/install/path_planing/lib/path_planing/path
+[4.746s] -- Set non-toolchain portion of runtime path of "/home/tinh/ros2_ws/install/path_planing/lib/path_planing/path" to ""
+[4.746s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/ament_index/resource_index/package_run_dependencies/path_planing
+[4.746s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/ament_index/resource_index/parent_prefix_path/path_planing
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/ament_prefix_path.sh
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/ament_prefix_path.dsv
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/path.sh
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/path.dsv
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.bash
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.sh
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.zsh
+[4.747s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.dsv
+[4.748s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/package.dsv
+[4.748s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/ament_index/resource_index/packages/path_planing
+[4.748s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/cmake/path_planingConfig.cmake
+[4.748s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/cmake/path_planingConfig-version.cmake
+[4.748s] -- Installing: /home/tinh/ros2_ws/install/path_planing/share/path_planing/package.xml
+[4.750s] Invoked command in '/home/tinh/ros2_ws/build/path_planing' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tinh/ros2_ws/build/path_planing

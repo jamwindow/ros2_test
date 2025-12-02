@@ -1,0 +1,5 @@
+[0.000000] (-) TimerEvent: {}
+[0.000281] (-) JobUnselected: {'identifier': 'kinetic_diff'}
+[0.000580] (-) JobUnselected: {'identifier': 'path_planing'}
+[0.000865] (-) JobUnselected: {'identifier': 'trajectory_stanley'}
+[0.000913] (-) EventReactorShutdown: {}

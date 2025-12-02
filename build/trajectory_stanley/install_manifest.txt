@@ -1,0 +1,16 @@
+/home/tinh/ros2_ws/install/trajectory_stanley/lib/trajectory_stanley/stanley_node
+/home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/package_run_dependencies/trajectory_stanley
+/home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/parent_prefix_path/trajectory_stanley
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/ament_prefix_path.sh
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/ament_prefix_path.dsv
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/path.sh
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/environment/path.dsv
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.bash
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.sh
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.zsh
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/local_setup.dsv
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/package.dsv
+/home/tinh/ros2_ws/install/trajectory_stanley/share/ament_index/resource_index/packages/trajectory_stanley
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/cmake/trajectory_stanleyConfig.cmake
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/cmake/trajectory_stanleyConfig-version.cmake
+/home/tinh/ros2_ws/install/trajectory_stanley/share/trajectory_stanley/package.xml

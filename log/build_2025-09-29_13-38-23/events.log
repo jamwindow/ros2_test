@@ -1,0 +1,144 @@
+[0.000000] (-) TimerEvent: {}
+[0.000148] (-) JobUnselected: {'identifier': 'Path_Planing'}
+[0.000213] (-) JobUnselected: {'identifier': 'trajectory_stanley'}
+[0.000253] (Kinetic_Diff) JobQueued: {'identifier': 'Kinetic_Diff', 'dependencies': OrderedDict()}
+[0.000278] (Kinetic_Diff) JobStarted: {'identifier': 'Kinetic_Diff'}
+[0.007861] (Kinetic_Diff) JobProgress: {'identifier': 'Kinetic_Diff', 'progress': 'cmake'}
+[0.008524] (Kinetic_Diff) Command: {'cmd': ['/usr/bin/cmake', '/home/tinh/ros2_ws/src/Kinetic_Diff', '-DCMAKE_INSTALL_PREFIX=/home/tinh/ros2_ws/install/Kinetic_Diff'], 'cwd': '/home/tinh/ros2_ws/build/Kinetic_Diff', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tinh', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tinh', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.104.2', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2521', 'SYSTEMD_EXEC_PID': '2820', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '9843', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tinh', 'JOURNAL_STREAM': '9:22877', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tinh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/tinh-ASUS-TUF-Gaming-A15-FA507RE-FA507RE:@/tmp/.ICE-unix/2754,unix/tinh-ASUS-TUF-Gaming-A15-FA507RE-FA507RE:/tmp/.ICE-unix/2754', 'INVOCATION_ID': 'b2a412e59d644cfaaeb265952ae18792', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/tinh/.config/Code/User/workspaceStorage/6bec524c5ff7ef553d2d2193b945b0d9/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.3JZHD3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tinh/ros2_ws/build/Kinetic_Diff', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.077141] (Kinetic_Diff) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.099151] (-) TimerEvent: {}
+[0.145712] (Kinetic_Diff) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.169306] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199273] (-) TimerEvent: {}
+[0.280998] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.291504] (Kinetic_Diff) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.291847] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.292328] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.299346] (-) TimerEvent: {}
+[0.303926] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.399462] (-) TimerEvent: {}
+[0.406398] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.416696] (Kinetic_Diff) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.416893] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.417262] (Kinetic_Diff) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.419506] (Kinetic_Diff) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.499557] (-) TimerEvent: {}
+[0.536657] (Kinetic_Diff) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.599656] (-) TimerEvent: {}
+[0.623030] (Kinetic_Diff) StdoutLine: {'line': b'-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.653117] (Kinetic_Diff) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.663383] (Kinetic_Diff) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.675826] (Kinetic_Diff) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.689088] (Kinetic_Diff) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.699762] (-) TimerEvent: {}
+[0.753409] (Kinetic_Diff) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.755394] (Kinetic_Diff) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.799855] (-) TimerEvent: {}
+[0.835783] (Kinetic_Diff) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[0.854143] (Kinetic_Diff) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[0.878461] (Kinetic_Diff) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.899947] (-) TimerEvent: {}
+[0.940460] (Kinetic_Diff) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.966865] (Kinetic_Diff) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[1.000072] (-) TimerEvent: {}
+[1.049918] (Kinetic_Diff) StderrLine: {'line': b'WARNING: Package name "Kinetic_Diff" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.\n'}
+[1.064260] (Kinetic_Diff) StdoutLine: {'line': b'-- Configuring done (1.0s)\n'}
+[1.073270] (Kinetic_Diff) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.075923] (Kinetic_Diff) StdoutLine: {'line': b'-- Build files have been written to: /home/tinh/ros2_ws/build/Kinetic_Diff\n'}
+[1.086081] (Kinetic_Diff) CommandEnded: {'returncode': 0}
+[1.086753] (Kinetic_Diff) JobProgress: {'identifier': 'Kinetic_Diff', 'progress': 'build'}
+[1.087457] (Kinetic_Diff) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tinh/ros2_ws/build/Kinetic_Diff', '--', '-j16', '-l16'], 'cwd': '/home/tinh/ros2_ws/build/Kinetic_Diff', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tinh', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tinh', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.104.2', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2521', 'SYSTEMD_EXEC_PID': '2820', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '9843', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tinh', 'JOURNAL_STREAM': '9:22877', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tinh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/tinh-ASUS-TUF-Gaming-A15-FA507RE-FA507RE:@/tmp/.ICE-unix/2754,unix/tinh-ASUS-TUF-Gaming-A15-FA507RE-FA507RE:/tmp/.ICE-unix/2754', 'INVOCATION_ID': 'b2a412e59d644cfaaeb265952ae18792', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/tinh/.config/Code/User/workspaceStorage/6bec524c5ff7ef553d2d2193b945b0d9/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.3JZHD3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tinh/ros2_ws/build/Kinetic_Diff', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.100168] (-) TimerEvent: {}
+[1.138582] (Kinetic_Diff) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/diff_node.dir/src/diff_node.cpp.o\x1b[0m\n'}
+[1.200319] (-) TimerEvent: {}
+[1.300653] (-) TimerEvent: {}
+[1.400986] (-) TimerEvent: {}
+[1.501289] (-) TimerEvent: {}
+[1.601587] (-) TimerEvent: {}
+[1.701874] (-) TimerEvent: {}
+[1.802186] (-) TimerEvent: {}
+[1.902495] (-) TimerEvent: {}
+[2.002763] (-) TimerEvent: {}
+[2.103056] (-) TimerEvent: {}
+[2.203807] (-) TimerEvent: {}
+[2.304127] (-) TimerEvent: {}
+[2.404475] (-) TimerEvent: {}
+[2.504791] (-) TimerEvent: {}
+[2.605077] (-) TimerEvent: {}
+[2.705403] (-) TimerEvent: {}
+[2.805695] (-) TimerEvent: {}
+[2.905928] (-) TimerEvent: {}
+[3.006219] (-) TimerEvent: {}
+[3.106538] (-) TimerEvent: {}
+[3.206777] (-) TimerEvent: {}
+[3.307047] (-) TimerEvent: {}
+[3.407311] (-) TimerEvent: {}
+[3.507612] (-) TimerEvent: {}
+[3.607912] (-) TimerEvent: {}
+[3.708258] (-) TimerEvent: {}
+[3.808549] (-) TimerEvent: {}
+[3.908818] (-) TimerEvent: {}
+[4.009113] (-) TimerEvent: {}
+[4.109371] (-) TimerEvent: {}
+[4.209653] (-) TimerEvent: {}
+[4.309947] (-) TimerEvent: {}
+[4.410167] (-) TimerEvent: {}
+[4.510424] (-) TimerEvent: {}
+[4.610682] (-) TimerEvent: {}
+[4.710989] (-) TimerEvent: {}
+[4.811289] (-) TimerEvent: {}
+[4.911625] (-) TimerEvent: {}
+[5.011921] (-) TimerEvent: {}
+[5.112219] (-) TimerEvent: {}
+[5.212662] (-) TimerEvent: {}
+[5.312976] (-) TimerEvent: {}
+[5.413312] (-) TimerEvent: {}
+[5.513632] (-) TimerEvent: {}
+[5.613929] (-) TimerEvent: {}
+[5.714284] (-) TimerEvent: {}
+[5.814600] (-) TimerEvent: {}
+[5.914909] (-) TimerEvent: {}
+[6.015283] (-) TimerEvent: {}
+[6.115602] (-) TimerEvent: {}
+[6.215918] (-) TimerEvent: {}
+[6.316259] (-) TimerEvent: {}
+[6.416513] (-) TimerEvent: {}
+[6.516827] (-) TimerEvent: {}
+[6.617139] (-) TimerEvent: {}
+[6.717467] (-) TimerEvent: {}
+[6.817773] (-) TimerEvent: {}
+[6.918081] (-) TimerEvent: {}
+[7.018405] (-) TimerEvent: {}
+[7.118721] (-) TimerEvent: {}
+[7.219034] (-) TimerEvent: {}
+[7.319331] (-) TimerEvent: {}
+[7.419648] (-) TimerEvent: {}
+[7.482360] (Kinetic_Diff) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable diff_node\x1b[0m\n'}
+[7.519754] (-) TimerEvent: {}
+[7.620033] (-) TimerEvent: {}
+[7.720300] (-) TimerEvent: {}
+[7.726811] (Kinetic_Diff) StdoutLine: {'line': b'[100%] Built target diff_node\n'}
+[7.740714] (Kinetic_Diff) CommandEnded: {'returncode': 0}
+[7.741069] (Kinetic_Diff) JobProgress: {'identifier': 'Kinetic_Diff', 'progress': 'install'}
+[7.749660] (Kinetic_Diff) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tinh/ros2_ws/build/Kinetic_Diff'], 'cwd': '/home/tinh/ros2_ws/build/Kinetic_Diff', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tinh', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tinh', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.104.2', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2521', 'SYSTEMD_EXEC_PID': '2820', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '9843', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tinh', 'JOURNAL_STREAM': '9:22877', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tinh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/tinh-ASUS-TUF-Gaming-A15-FA507RE-FA507RE:@/tmp/.ICE-unix/2754,unix/tinh-ASUS-TUF-Gaming-A15-FA507RE-FA507RE:/tmp/.ICE-unix/2754', 'INVOCATION_ID': 'b2a412e59d644cfaaeb265952ae18792', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'PYTHONSTARTUP': '/home/tinh/.config/Code/User/workspaceStorage/6bec524c5ff7ef553d2d2193b945b0d9/ms-python.python/pythonrc.py', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.3JZHD3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tinh/ros2_ws/build/Kinetic_Diff', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[7.757346] (Kinetic_Diff) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.757879] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/lib/Kinetic_Diff/diff_node\n'}
+[7.761848] (Kinetic_Diff) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tinh/ros2_ws/install/Kinetic_Diff/lib/Kinetic_Diff/diff_node" to ""\n'}
+[7.762001] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/ament_index/resource_index/package_run_dependencies/Kinetic_Diff\n'}
+[7.762144] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/ament_index/resource_index/parent_prefix_path/Kinetic_Diff\n'}
+[7.762337] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/ament_prefix_path.sh\n'}
+[7.762451] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/ament_prefix_path.dsv\n'}
+[7.762575] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/path.sh\n'}
+[7.762682] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/path.dsv\n'}
+[7.762794] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.bash\n'}
+[7.762958] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.sh\n'}
+[7.763278] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.zsh\n'}
+[7.763430] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.dsv\n'}
+[7.763550] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/package.dsv\n'}
+[7.763675] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/ament_index/resource_index/packages/Kinetic_Diff\n'}
+[7.763839] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/cmake/Kinetic_DiffConfig.cmake\n'}
+[7.763955] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/cmake/Kinetic_DiffConfig-version.cmake\n'}
+[7.764049] (Kinetic_Diff) StdoutLine: {'line': b'-- Installing: /home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/package.xml\n'}
+[7.765741] (Kinetic_Diff) CommandEnded: {'returncode': 0}
+[7.776294] (Kinetic_Diff) JobEnded: {'identifier': 'Kinetic_Diff', 'rc': 0}
+[7.776875] (-) EventReactorShutdown: {}

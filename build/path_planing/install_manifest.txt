@@ -1,0 +1,16 @@
+/home/tinh/ros2_ws/install/path_planing/lib/path_planing/path
+/home/tinh/ros2_ws/install/path_planing/share/ament_index/resource_index/package_run_dependencies/path_planing
+/home/tinh/ros2_ws/install/path_planing/share/ament_index/resource_index/parent_prefix_path/path_planing
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/ament_prefix_path.sh
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/ament_prefix_path.dsv
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/path.sh
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/environment/path.dsv
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.bash
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.sh
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.zsh
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/local_setup.dsv
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/package.dsv
+/home/tinh/ros2_ws/install/path_planing/share/ament_index/resource_index/packages/path_planing
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/cmake/path_planingConfig.cmake
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/cmake/path_planingConfig-version.cmake
+/home/tinh/ros2_ws/install/path_planing/share/path_planing/package.xml

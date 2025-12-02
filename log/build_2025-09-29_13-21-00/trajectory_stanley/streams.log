@@ -1,0 +1,29 @@
+[0.008s] Invoking command in '/home/tinh/ros2_ws/build/trajectory_stanley': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tinh/ros2_ws/src/trajectory_stanley -DCMAKE_INSTALL_PREFIX=/home/tinh/ros2_ws/install/trajectory_stanley
+[0.023s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.204s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.228s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.235s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.244s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.254s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.303s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.304s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.367s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.423s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.448s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.548s] -- Configuring done (0.5s)
+[0.550s] [31mCMake Error at CMakeLists.txt:26 (add_executable):
+[0.550s]   Cannot find source file:
+[0.550s] 
+[0.551s]     src/stanley_node.cpp
+[0.551s] 
+[0.551s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+[0.551s]   .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+[0.551s]   .f95 .f03 .hip .ispc
+[0.551s] 
+[0.551s] [0m
+[0.552s] [31mCMake Error at CMakeLists.txt:26 (add_executable):
+[0.552s]   No SOURCES given to target: stanley_node
+[0.552s] 
+[0.552s] [0m
+[0.552s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[0.561s] Invoked command in '/home/tinh/ros2_ws/build/trajectory_stanley' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tinh/ros2_ws/src/trajectory_stanley -DCMAKE_INSTALL_PREFIX=/home/tinh/ros2_ws/install/trajectory_stanley

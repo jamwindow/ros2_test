@@ -1,0 +1,25 @@
+[0.013s] Invoking command in '/home/tinh/ros2_ws/build/kinetic_diff': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/kinetic_diff -- -j16 -l16
+[0.140s] [ 50%] [32mBuilding CXX object CMakeFiles/diff_node.dir/src/diff_node.cpp.o[0m
+[6.611s] [100%] [32m[1mLinking CXX executable diff_node[0m
+[6.884s] [100%] Built target diff_node
+[6.896s] Invoked command in '/home/tinh/ros2_ws/build/kinetic_diff' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/kinetic_diff -- -j16 -l16
+[6.908s] Invoking command in '/home/tinh/ros2_ws/build/kinetic_diff': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tinh/ros2_ws/build/kinetic_diff
+[6.917s] -- Install configuration: ""
+[6.918s] -- Installing: /home/tinh/ros2_ws/install/kinetic_diff/lib/kinetic_diff/diff_node
+[6.923s] -- Set non-toolchain portion of runtime path of "/home/tinh/ros2_ws/install/kinetic_diff/lib/kinetic_diff/diff_node" to ""
+[6.923s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/ament_index/resource_index/package_run_dependencies/kinetic_diff
+[6.923s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/ament_index/resource_index/parent_prefix_path/kinetic_diff
+[6.923s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/environment/ament_prefix_path.sh
+[6.923s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/environment/ament_prefix_path.dsv
+[6.923s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/environment/path.sh
+[6.923s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/environment/path.dsv
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/local_setup.bash
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/local_setup.sh
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/local_setup.zsh
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/local_setup.dsv
+[6.924s] -- Installing: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/package.dsv
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/ament_index/resource_index/packages/kinetic_diff
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/cmake/kinetic_diffConfig.cmake
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/cmake/kinetic_diffConfig-version.cmake
+[6.924s] -- Up-to-date: /home/tinh/ros2_ws/install/kinetic_diff/share/kinetic_diff/package.xml
+[6.926s] Invoked command in '/home/tinh/ros2_ws/build/kinetic_diff' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tinh/ros2_ws/build/kinetic_diff

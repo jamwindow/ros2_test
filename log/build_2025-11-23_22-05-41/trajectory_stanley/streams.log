@@ -1,0 +1,10 @@
+[0.018s] Invoking command in '/home/tinh/ros2_ws/build/trajectory_stanley': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/trajectory_stanley -- -j16 -l16
+[0.149s] [ 50%] [32mBuilding CXX object CMakeFiles/stanley_node.dir/src/stanley_node.cpp.o[0m
+[0.765s] [01m[K/home/tinh/ros2_ws/src/trajectory_stanley/src/stanley_node.cpp:52:10:[m[K [01;31m[Kfatal error: [m[Ktf2/LinearMath/Quaternion.h: No such file or directory
+[0.765s]    52 | #include [01;31m[K"tf2/LinearMath/Quaternion.h"[m[K
+[0.765s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.765s] compilation terminated.
+[0.780s] gmake[2]: *** [CMakeFiles/stanley_node.dir/build.make:76: CMakeFiles/stanley_node.dir/src/stanley_node.cpp.o] Error 1
+[0.781s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/stanley_node.dir/all] Error 2
+[0.781s] gmake: *** [Makefile:146: all] Error 2
+[0.787s] Invoked command in '/home/tinh/ros2_ws/build/trajectory_stanley' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tinh/ros2_ws/build/trajectory_stanley -- -j16 -l16

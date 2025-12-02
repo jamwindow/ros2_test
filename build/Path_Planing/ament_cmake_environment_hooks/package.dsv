@@ -1,0 +1,4 @@
+source;share/Path_Planing/local_setup.bash
+source;share/Path_Planing/local_setup.dsv
+source;share/Path_Planing/local_setup.sh
+source;share/Path_Planing/local_setup.zsh

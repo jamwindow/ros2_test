@@ -1,0 +1,8 @@
+source;share/Kinetic_Diff/hook/cmake_prefix_path.ps1
+source;share/Kinetic_Diff/hook/cmake_prefix_path.dsv
+source;share/Kinetic_Diff/hook/cmake_prefix_path.sh
+source;share/Kinetic_Diff/local_setup.bash
+source;share/Kinetic_Diff/local_setup.dsv
+source;share/Kinetic_Diff/local_setup.ps1
+source;share/Kinetic_Diff/local_setup.sh
+source;share/Kinetic_Diff/local_setup.zsh

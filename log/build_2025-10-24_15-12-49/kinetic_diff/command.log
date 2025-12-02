@@ -1,0 +1,2 @@
+Invoking command in '/home/tinh/ros2_ws/build/kinetic_diff': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tinh/ros2_ws/src/kinetic_diff -DCMAKE_INSTALL_PREFIX=/home/tinh/ros2_ws/install/kinetic_diff
+Invoked command in '/home/tinh/ros2_ws/build/kinetic_diff' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tinh/ros2_ws/src/kinetic_diff -DCMAKE_INSTALL_PREFIX=/home/tinh/ros2_ws/install/kinetic_diff

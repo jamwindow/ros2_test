@@ -1,0 +1,30 @@
+ros2_ws/                      # Workspace chính
+├── src/
+│   ├── diff_drive_controller/ # Package cho mô hình động học (differential drive)
+│   │   ├── package.xml
+│   │   ├── CMakeLists.txt
+│   │   └── src/
+│   │       └── diff_drive_node.cpp   # Node xử lý kinematic model
+│   │
+│   ├── trajectory_follower/  # Package cho thuật toán trajectory (Stanley controller)
+│   │   ├── package.xml
+│   │   ├── CMakeLists.txt
+│   │   └── src/
+│   │       └── trajectory_node.cpp   # Node xử lý trajectory
+│   │
+│   ├── bringup/              # Package để launch tất cả
+│   │   ├── package.xml
+│   │   ├── CMakeLists.txt
+│   │   └── launch/
+│   │       └── car_bringup.launch.py # File launch tổng
+│   │
+│   └── msgs/                 # (tuỳ chọn) Package để định nghĩa message riêng
+│       ├── package.xml
+│       ├── CMakeLists.txt
+│       └── msg/
+│           ├── Trajectory.msg
+│           └── ControlCommand.msg
+│
+└── install/
+└── build/
+└── log/

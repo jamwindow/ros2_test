@@ -1,0 +1,16 @@
+/home/tinh/ros2_ws/install/Kinetic_Diff/lib/Kinetic_Diff/diff_node
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/ament_index/resource_index/package_run_dependencies/Kinetic_Diff
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/ament_index/resource_index/parent_prefix_path/Kinetic_Diff
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/ament_prefix_path.sh
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/ament_prefix_path.dsv
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/path.sh
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/environment/path.dsv
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.bash
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.sh
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.zsh
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/local_setup.dsv
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/package.dsv
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/ament_index/resource_index/packages/Kinetic_Diff
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/cmake/Kinetic_DiffConfig.cmake
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/cmake/Kinetic_DiffConfig-version.cmake
+/home/tinh/ros2_ws/install/Kinetic_Diff/share/Kinetic_Diff/package.xml
